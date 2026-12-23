@@ -2,7 +2,7 @@
 
 I'm a senior data engineer in Addis Ababa. I design and build governed data platforms for fintech and digital lending, from source systems and change data capture (CDC) to tested models and dashboards. I've worked with data and software since 2021, and on production data platforms since 2024. AI engineering is my second discipline.
 
-I'm open to Senior Data Engineer, Data Architect and Analytics/BI roles: remote, in Addis Ababa, or relocating for the right one. I also take on selected consulting in data and AI.
+I'm open to Senior Data Engineer, Data Platform Engineer, Data Architect, Analytics/BI and AI Engineer roles: remote, in Addis Ababa, or relocating for the right one. I also take on selected consulting in data and AI.
 
 [Portfolio](https://matidata.ethioneural.com) | [CV](https://matidata.ethioneural.com/cv) | [Evidence](https://matidata.ethioneural.com/evidence) | [LinkedIn](https://www.linkedin.com/in/matiwos-desalegn/) | [Book a call](https://cal.com/matiwos-desalegn-b2fps4/matidata)
 
