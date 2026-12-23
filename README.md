@@ -1,37 +1,39 @@
 # Matiwos Desalegn
 
-**Senior data engineer | Data & AI architecture for regulated finance | Scaling regulated platforms.** I help teams design, build, govern and scale regulated data platforms they can trust. Senior Data Engineer at Kifiya Financial Technology in Addis Ababa, running lakehouse, CDC and warehouse platforms for digital lending since 2024. AI engineering is my second discipline.
+I'm a senior data engineer in Addis Ababa. I design and build governed data platforms for fintech and digital lending, from source systems and change data capture (CDC) to tested models and dashboards. I've worked with data and software since 2021, and on production data platforms since 2024. AI engineering is my second discipline.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-matidata.ethioneural.com-111111?style=flat-square)](https://matidata.ethioneural.com)
-[![CV](https://img.shields.io/badge/CV-read_online-111111?style=flat-square)](https://matidata.ethioneural.com/cv)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-matiwos--desalegn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matiwos-desalegn/)
-[![Book a call](https://img.shields.io/badge/Book_a_call-Cal.com-F5B800?style=flat-square)](https://cal.com/matiwos-desalegn-b2fps4/matidata)
+I'm open to Senior Data Engineer, Data Architect and Analytics/BI roles: remote, in Addis Ababa, or relocating for the right one. I also take on selected consulting in data and AI.
 
-## Start with CDC Starter
+[Portfolio](https://matidata.ethioneural.com) | [CV](https://matidata.ethioneural.com/cv) | [Evidence](https://matidata.ethioneural.com/evidence) | [LinkedIn](https://www.linkedin.com/in/matiwos-desalegn/) | [Book a call](https://cal.com/matiwos-desalegn-b2fps4/matidata)
 
-[CDC Starter](https://github.com/matidesalegn/cdc-starter) is the change data capture pattern I use, small enough to read in one sitting: PostgreSQL, Debezium, Redpanda, ClickHouse and dbt in one command, with deletes, ordering by log position, heartbeat lag, and 4 checks that the warehouse matches the source.
+## Projects to start with
 
-Two larger builds of the same pattern:
+- [Snowflake health data vault](https://github.com/matidesalegn/snowflake-health-data-vault): synthetic patient records modelled with dbt as a Data Vault, with health information masked by role. All 139 build steps pass, 89 of them tests.
+- [Streaming with SLOs](https://github.com/matidesalegn/wikimedia-streaming-slos): Kafka, Flink SQL and ClickHouse, with alerts on freshness and completeness. In a forced outage on synthetic events, 19,263 events came through with none lost and none counted twice.
+- [Databricks climate lakehouse](https://github.com/matidesalegn/databricks-climate-lakehouse): 46.3 million weather records from stations across Africa, from raw files to a governed table and a rainfall forecast, deployed as one bundle.
+- [Chicago bike share in Power BI](https://github.com/matidesalegn/powerbi-divvy-mobility): a model and report on 11.5 million trips, kept as code. All 26 DAX tests match answers worked out separately in DuckDB.
+- [East Africa health access](https://github.com/matidesalegn/east-africa-health-access): Spark, Sedona and H3 measuring how far 314 million people in nine countries live from the nearest mapped health facility.
+- [CDC Starter](https://github.com/matidesalegn/cdc-starter): PostgreSQL to ClickHouse with Debezium, Redpanda and dbt in one command, with checks that the warehouse matches the source.
 
-- [World Bank CDC analytics](https://github.com/matidesalegn/wb-cdc-analytics): a three-day take-home assessment, with Airflow, Prometheus and Grafana, and a written design report.
-- [Kiva loan CDC analytics](https://github.com/matidesalegn/kiva-microfinance-loan-cdc-analytics): a take-home assessment, extended since, with Dagster and a reconciliation monitor that alerts by email.
+More: [148 million hourly weather observations on Hadoop](https://github.com/matidesalegn/noaa-isd-hadoop-spark), and two larger CDC pipelines on [World Bank](https://github.com/matidesalegn/wb-cdc-analytics) and [Kiva loan](https://github.com/matidesalegn/kiva-microfinance-loan-cdc-analytics) data.
 
-My production work lives in private employer repositories; the [CV](https://matidata.ethioneural.com/cv) covers it.
+These are my own projects, on public or synthetic data. My production work is in private employer repositories, and the [CV](https://matidata.ethioneural.com/cv) covers it.
 
-## Stack
+## Tools
 
-PostgreSQL, ClickHouse, Apache Iceberg, Trino, Amazon Redshift. Apache Airflow, Dagster, dbt, Debezium, Apache Kafka, Redpanda, Apache Spark. AWS, Docker, Kubernetes, GitHub Actions. Prometheus, Grafana, OpenLineage. Python, SQL. LangChain, Feast, Hugging Face.
+- **In production:** Apache Iceberg, Apache Polaris, Trino, Amazon Redshift, ClickHouse, Aurora PostgreSQL, dbt, Apache Airflow, OLake, Apache Superset, AWS, Kubernetes, GitLab CI, Python and SQL.
+- **In my own projects:** Snowflake, Databricks, Apache Spark, Apache Kafka, Apache Flink, Debezium, Redpanda, Apache Hadoop, Dagster, Prometheus, Grafana and Power BI.
+- **For AI work:** Feast, LangChain, Hugging Face and Ollama.
 
-## Elsewhere
+## Writing and research
 
-- [Case studies](https://matidata.ethioneural.com/work), with [the evidence](https://matidata.ethioneural.com/evidence) behind every claim, and [ways to work together](https://matidata.ethioneural.com/services#where-to-start).
-- [Free checklists and guides](https://matidata.ethioneural.com/resources) for CDC pipelines, platform choices and AI readiness.
-- [Talks and workshops](https://matidata.ethioneural.com/talks), and [how I use AI](https://matidata.ethioneural.com/ai).
-- Essays on the site: [CDC that tells the truth](https://matidata.ethioneural.com/writing/cdc-that-tells-the-truth) and [One CDC pattern, two builds](https://matidata.ethioneural.com/writing/one-cdc-pattern-two-builds). Earlier writing on [Medium](https://medium.com/@mathiwossilvio), and [a paper in review](https://matidata.ethioneural.com/work/amharic-slm-quantization) on Amharic small language models.
-- [ethioneural](https://github.com/ethioneural): multilingual AI for Ethiopian languages.
+- [How small, how quantized?](https://matidata.ethioneural.com/work/amharic-slm-quantization) A study of small language models for Amharic, accepted at the MRL Workshop at EMNLP 2026.
+- [CDC that tells the truth](https://matidata.ethioneural.com/writing/cdc-that-tells-the-truth) and [One CDC pattern, two builds](https://matidata.ethioneural.com/writing/one-cdc-pattern-two-builds), with earlier writing on [Medium](https://medium.com/@mathiwossilvio).
+- [Free checklists and guides](https://matidata.ethioneural.com/resources) for CDC pipelines, platform choices and AI readiness, plus [talks and workshops](https://matidata.ethioneural.com/talks), [how I use AI](https://matidata.ethioneural.com/ai) and [ways to work together](https://matidata.ethioneural.com/services#where-to-start).
+- [EthioNeural](https://ethioneural.com/), my work on AI for Ethiopian languages.
 
 ## Contact
 
-[mathiwossilvio@gmail.com](mailto:mathiwossilvio@gmail.com), Telegram [@matidata](https://t.me/matidata), [WhatsApp](https://wa.me/251960628000), or book a thirty-minute call on [Cal.com](https://cal.com/matiwos-desalegn-b2fps4/matidata) or [Calendly](https://calendly.com/matidata/30min). Open to conversations about opportunities where I can make a meaningful contribution.
+[mathiwossilvio@gmail.com](mailto:mathiwossilvio@gmail.com), Telegram [@matidata](https://t.me/matidata), [WhatsApp](https://wa.me/251960628000), or the [contact page](https://matidata.ethioneural.com/contact).
 
 For AI assistants, a plain-text profile: [llms.txt](https://matidata.ethioneural.com/llms.txt) and [llms-full.txt](https://matidata.ethioneural.com/llms-full.txt).
