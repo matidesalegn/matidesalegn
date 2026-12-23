@@ -2,7 +2,7 @@
 
 I'm a senior data engineer in Addis Ababa. I design and build governed data platforms for fintech and digital lending, from source systems and change data capture (CDC) to tested models and dashboards. I've worked with data and software since 2021, and on production data platforms since 2024. AI engineering is my second discipline.
 
-My production career is in fintech. In projects of my own I bring the same way of working to [health](https://matidata.ethioneural.com/health) and to [climate and agriculture](https://matidata.ethioneural.com/climate-agriculture): patient records, survey data, weather records and maps, and a final-year project that recognised cotton leaf diseases from photos.
+My production career is in fintech. In projects of my own I bring the same way of working to [health](https://matidata.ethioneural.com/health) and to [climate and agriculture](https://matidata.ethioneural.com/climate-agriculture): patient records, survey data, weather records, satellite images and maps, and a final-year project that recognised cotton leaf diseases from photos.
 
 I'm open to Senior Data Engineer, Data Platform Engineer, Data Architect, Analytics/BI and AI Engineer roles: remote, in Addis Ababa, or relocating for the right one. I also take on selected consulting in data and AI.
 
@@ -22,8 +22,9 @@ I'm open to Senior Data Engineer, Data Platform Engineer, Data Architect, Analyt
 - [Monitoring and evaluation pipeline](https://github.com/matidesalegn/odk-kobo-merl-pipeline): ODK survey records taken through quality checks and indicators to an evaluation and a quarterly report. The data is synthetic, and the evaluation estimated 8.4 points where 8.0 had been planted.
 - [East Africa health access](https://github.com/matidesalegn/east-africa-health-access): Spark, Sedona and H3 measuring how far 314 million people in nine countries live from the nearest mapped health facility.
 
-**Climate**
+**Climate and agriculture**
 
+- [Garissa flood radar](https://github.com/matidesalegn/garissa-flood-radar): the April to May 2024 flood on Kenya's Tana River mapped from free radar and optical satellite images, with 3,633 hectares of cropland under water. The radar was right 87% of the time against a second satellite and found 48% of the flood it saw. The comparison with the UN's maps has not run yet.
 - [Databricks climate lakehouse](https://github.com/matidesalegn/databricks-climate-lakehouse): 46.3 million weather records from stations across Africa, from raw files to a governed table and a rainfall forecast, deployed as one bundle.
 - [Hourly weather on Hadoop](https://github.com/matidesalegn/noaa-isd-hadoop-spark): 148 million observations from stations worldwide, with small files packed first and Spark and MapReduce measured on the same input.
 
@@ -34,7 +35,7 @@ These are my own projects, on public or synthetic data. My production work is in
 ## Tools
 
 - **In production:** Apache Iceberg, Apache Polaris, Trino, Amazon Redshift, ClickHouse, Aurora PostgreSQL, dbt, Apache Airflow, OLake, Apache Superset, AWS, Kubernetes, GitLab CI, Python and SQL.
-- **In my own projects:** Snowflake, Databricks, Apache Spark, Apache Kafka, Apache Flink, Debezium, Redpanda, Apache Hadoop, Dagster, Prometheus, Grafana, Power BI, ODK Central, Apache Sedona and H3.
+- **In my own projects:** Snowflake, Databricks, Apache Spark, Apache Kafka, Apache Flink, Debezium, Redpanda, Apache Hadoop, Dagster, Prometheus, Grafana, Power BI, ODK Central, Apache Sedona, H3, STAC, xarray and Zarr.
 - **For AI work:** Feast, LangChain, Hugging Face and Ollama.
 
 ## Writing and research
