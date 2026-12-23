@@ -2,28 +2,39 @@
 
 I'm a senior data engineer in Addis Ababa. I design and build governed data platforms for fintech and digital lending, from source systems and change data capture (CDC) to tested models and dashboards. I've worked with data and software since 2021, and on production data platforms since 2024. AI engineering is my second discipline.
 
+My production career is in fintech. In projects of my own I bring the same way of working to [health](https://matidata.ethioneural.com/health) and to [climate and agriculture](https://matidata.ethioneural.com/climate-agriculture): patient records, survey data, weather records and maps, and a final-year project that recognised cotton leaf diseases from photos.
+
 I'm open to Senior Data Engineer, Data Platform Engineer, Data Architect, Analytics/BI and AI Engineer roles: remote, in Addis Ababa, or relocating for the right one. I also take on selected consulting in data and AI.
 
 [Portfolio](https://matidata.ethioneural.com) | [CV](https://matidata.ethioneural.com/cv) | [Evidence](https://matidata.ethioneural.com/evidence) | [LinkedIn](https://www.linkedin.com/in/matiwos-desalegn/) | [Book a call](https://cal.com/matiwos-desalegn-b2fps4/matidata)
 
 ## Projects to start with
 
-- [Snowflake health data vault](https://github.com/matidesalegn/snowflake-health-data-vault): synthetic patient records modelled with dbt as a Data Vault, with health information masked by role. All 139 build steps pass, 89 of them tests.
+**Data platforms**
+
 - [Streaming with SLOs](https://github.com/matidesalegn/wikimedia-streaming-slos): Kafka, Flink SQL and ClickHouse, with alerts on freshness and completeness. In a forced outage on synthetic events, 19,263 events came through with none lost and none counted twice.
-- [Databricks climate lakehouse](https://github.com/matidesalegn/databricks-climate-lakehouse): 46.3 million weather records from stations across Africa, from raw files to a governed table and a rainfall forecast, deployed as one bundle.
 - [Chicago bike share in Power BI](https://github.com/matidesalegn/powerbi-divvy-mobility): a model and report on 11.5 million trips, kept as code. All 26 DAX tests match answers worked out separately in DuckDB.
-- [East Africa health access](https://github.com/matidesalegn/east-africa-health-access): Spark, Sedona and H3 measuring how far 314 million people in nine countries live from the nearest mapped health facility.
-- [Monitoring and evaluation pipeline](https://github.com/matidesalegn/odk-kobo-merl-pipeline): ODK survey records taken through quality checks and indicators to an evaluation and a quarterly report. The data is synthetic, and the evaluation estimated 8.4 points where 8.0 had been planted.
 - [CDC Starter](https://github.com/matidesalegn/cdc-starter): PostgreSQL to ClickHouse with Debezium, Redpanda and dbt in one command, with checks that the warehouse matches the source.
 
-More: [148 million hourly weather observations on Hadoop](https://github.com/matidesalegn/noaa-isd-hadoop-spark), and two larger CDC pipelines on [World Bank](https://github.com/matidesalegn/wb-cdc-analytics) and [Kiva loan](https://github.com/matidesalegn/kiva-microfinance-loan-cdc-analytics) data.
+**Health**
+
+- [Snowflake health data vault](https://github.com/matidesalegn/snowflake-health-data-vault): synthetic patient records modelled with dbt as a Data Vault, with health information masked by role. All 139 build steps pass, 89 of them tests.
+- [Monitoring and evaluation pipeline](https://github.com/matidesalegn/odk-kobo-merl-pipeline): ODK survey records taken through quality checks and indicators to an evaluation and a quarterly report. The data is synthetic, and the evaluation estimated 8.4 points where 8.0 had been planted.
+- [East Africa health access](https://github.com/matidesalegn/east-africa-health-access): Spark, Sedona and H3 measuring how far 314 million people in nine countries live from the nearest mapped health facility.
+
+**Climate**
+
+- [Databricks climate lakehouse](https://github.com/matidesalegn/databricks-climate-lakehouse): 46.3 million weather records from stations across Africa, from raw files to a governed table and a rainfall forecast, deployed as one bundle.
+- [Hourly weather on Hadoop](https://github.com/matidesalegn/noaa-isd-hadoop-spark): 148 million observations from stations worldwide, with small files packed first and Spark and MapReduce measured on the same input.
+
+More: two larger CDC pipelines on [World Bank](https://github.com/matidesalegn/wb-cdc-analytics) and [Kiva loan](https://github.com/matidesalegn/kiva-microfinance-loan-cdc-analytics) data.
 
 These are my own projects, on public or synthetic data. My production work is in private employer repositories, and the [CV](https://matidata.ethioneural.com/cv) covers it.
 
 ## Tools
 
 - **In production:** Apache Iceberg, Apache Polaris, Trino, Amazon Redshift, ClickHouse, Aurora PostgreSQL, dbt, Apache Airflow, OLake, Apache Superset, AWS, Kubernetes, GitLab CI, Python and SQL.
-- **In my own projects:** Snowflake, Databricks, Apache Spark, Apache Kafka, Apache Flink, Debezium, Redpanda, Apache Hadoop, Dagster, Prometheus, Grafana, Power BI and ODK Central.
+- **In my own projects:** Snowflake, Databricks, Apache Spark, Apache Kafka, Apache Flink, Debezium, Redpanda, Apache Hadoop, Dagster, Prometheus, Grafana, Power BI, ODK Central, Apache Sedona and H3.
 - **For AI work:** Feast, LangChain, Hugging Face and Ollama.
 
 ## Writing and research
