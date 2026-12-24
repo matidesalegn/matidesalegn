@@ -24,7 +24,7 @@ I'm open to Senior Data Engineer, Data Platform Engineer, Data Architect, Analyt
 
 **Climate and agriculture**
 
-- [Garissa flood radar](https://github.com/matidesalegn/garissa-flood-radar): the April to May 2024 flood on Kenya's Tana River mapped from free radar and optical satellite images, with 3,633 hectares of cropland under water. The radar was right 87% of the time against a second satellite and found 48% of the flood it saw. The comparison with the UN's maps has not run yet.
+- [Garissa flood radar](https://github.com/matidesalegn/garissa-flood-radar): the April to May 2024 flood on Kenya's Tana River mapped from free radar and optical satellite images, with 3,633 hectares of cropland under water. The radar was right 87% of the time against a second satellite and found 48% of the flood it saw. Against the UN's own map of 5 May it was right 91% of the time and found half of the water.
 - [Databricks climate lakehouse](https://github.com/matidesalegn/databricks-climate-lakehouse): 46.3 million weather records from stations across Africa, from raw files to a governed table and a rainfall forecast, deployed as one bundle.
 - [Hourly weather on Hadoop](https://github.com/matidesalegn/noaa-isd-hadoop-spark): 148 million observations from stations worldwide, with small files packed first and Spark and MapReduce measured on the same input.
 
