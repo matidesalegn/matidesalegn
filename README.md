@@ -28,20 +28,20 @@ I'm open to Senior Data Engineer, Data Platform Engineer, Data Architect, Analyt
 - [Databricks climate lakehouse](https://github.com/matidesalegn/databricks-climate-lakehouse): 46.3 million weather records from stations across Africa, from raw files to a governed table and a rainfall forecast, deployed as one bundle.
 - [Hourly weather on Hadoop](https://github.com/matidesalegn/noaa-isd-hadoop-spark): 148 million observations from stations worldwide, with small files packed first and Spark and MapReduce measured on the same input.
 
-More: two larger CDC pipelines on [World Bank](https://github.com/matidesalegn/wb-cdc-analytics) and [Kiva loan](https://github.com/matidesalegn/kiva-microfinance-loan-cdc-analytics) data.
+More: a larger CDC pipeline on [World Bank data](https://github.com/matidesalegn/wb-cdc-analytics), with Airflow, Prometheus and alert runbooks.
 
 These are my own projects, on public or synthetic data. My production work is in private employer repositories, and the [CV](https://matidata.ethioneural.com/cv) covers it.
 
 ## Tools
 
 - **In production:** Apache Iceberg, Apache Polaris, Trino, Amazon Redshift, ClickHouse, Aurora PostgreSQL, dbt, Apache Airflow, OLake, Apache Superset, AWS, Kubernetes, GitLab CI, Python and SQL.
-- **In my own projects:** Snowflake, Databricks, Apache Spark, Apache Kafka, Apache Flink, Debezium, Redpanda, Apache Hadoop, Dagster, Prometheus, Grafana, Power BI, ODK Central, Apache Sedona, H3, STAC, xarray and Zarr.
+- **In my own projects:** Snowflake, Databricks, Apache Spark, Apache Kafka, Apache Flink, Debezium, Redpanda, Apache Hadoop, Prometheus, Grafana, Power BI, ODK Central, Apache Sedona, H3, STAC, xarray and Zarr.
 - **For AI work:** Feast, LangChain, Hugging Face and Ollama.
 
 ## Writing and research
 
 - [How small, how quantized?](https://matidata.ethioneural.com/work/amharic-slm-quantization) A study of small language models for Amharic, accepted at the MRL Workshop at EMNLP 2026.
-- [CDC that tells the truth](https://matidata.ethioneural.com/writing/cdc-that-tells-the-truth) and [One CDC pattern, two builds](https://matidata.ethioneural.com/writing/one-cdc-pattern-two-builds), with earlier writing on [Medium](https://medium.com/@mathiwossilvio).
+- [CDC that tells the truth](https://matidata.ethioneural.com/writing/cdc-that-tells-the-truth), with earlier writing on [Medium](https://medium.com/@mathiwossilvio).
 - [Free checklists and guides](https://matidata.ethioneural.com/resources) for CDC pipelines, platform choices and AI readiness, plus [talks and workshops](https://matidata.ethioneural.com/talks), [how I use AI](https://matidata.ethioneural.com/ai) and [ways to work together](https://matidata.ethioneural.com/services#where-to-start).
 - [EthioNeural](https://ethioneural.com/), my work on AI for Ethiopian languages.
 
