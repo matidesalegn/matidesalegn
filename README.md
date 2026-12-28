@@ -40,7 +40,7 @@ These are my own projects, on public or synthetic data. My production work is in
 
 ## Writing and research
 
-- [How small, how quantized?](https://matidata.ethioneural.com/work/amharic-slm-quantization) A study of small language models for Amharic, accepted at the MRL Workshop at EMNLP 2026.
+- [How small, how quantized?](https://matidata.ethioneural.com/work/amharic-slm-quantization) A study of small language models for Amharic, published as an EthioNeural preprint ([DOI](https://doi.org/10.5281/zenodo.25717176), [code](https://github.com/ethioneural/amharic-slm-quantization)).
 - [CDC that tells the truth](https://matidata.ethioneural.com/writing/cdc-that-tells-the-truth), with earlier writing on [Medium](https://medium.com/@mathiwossilvio).
 - [Free checklists and guides](https://matidata.ethioneural.com/resources) for CDC pipelines, platform choices and AI readiness, plus [talks and workshops](https://matidata.ethioneural.com/talks), [how I use AI](https://matidata.ethioneural.com/ai) and [ways to work together](https://matidata.ethioneural.com/services#where-to-start).
 - [EthioNeural](https://ethioneural.com/), my work on AI for Ethiopian languages.
