@@ -34,7 +34,7 @@ These are my own projects, on public or synthetic data. My production work is in
 
 ## Tools
 
-- **In production:** Apache Iceberg, Apache Polaris, Trino, Amazon Redshift, ClickHouse, Aurora PostgreSQL, dbt, Apache Airflow, OLake, Apache Superset, AWS, Kubernetes, GitLab CI, Terraform, Snowflake, Databricks, Apache Spark, Apache Kafka, Debezium, Prometheus, Grafana, Python and SQL.
+- **In production:** Apache Iceberg, Apache Polaris, Trino, Amazon Redshift, ClickHouse, Aurora PostgreSQL, dbt, Apache Airflow, OLake, Apache Superset, AWS, Google Cloud (BigQuery, Cloud Storage, Firebase, Google Analytics), Kubernetes, GitLab CI, Terraform, Snowflake, Databricks, Apache Spark, Apache Kafka, Debezium, Prometheus, Grafana, Python and SQL.
 - **In my own projects:** Apache Flink, Redpanda, Apache Hadoop, Power BI, ODK Central, Apache Sedona, H3, STAC, xarray and Zarr.
 - **For AI work:** Feast, LangChain, Hugging Face and Ollama.
 
