@@ -34,9 +34,10 @@ These are my own projects, on public or synthetic data. My production work is in
 
 ## Tools
 
-- **In production:** Apache Iceberg, Apache Polaris, Trino, Amazon Redshift, ClickHouse, Aurora PostgreSQL, dbt, Apache Airflow, OLake, Apache Superset, AWS, Google Cloud (BigQuery, Cloud Storage, Firebase, Google Analytics), Kubernetes, GitLab CI, Terraform, Snowflake, Databricks, Apache Spark, Apache Kafka, Debezium, Prometheus, Grafana, Python and SQL.
+- **In production:** Apache Iceberg, Apache Polaris, Trino, Amazon Redshift, ClickHouse, Aurora PostgreSQL, dbt, Apache Airflow, OLake, Apache Superset, AWS, Google Cloud (BigQuery, Cloud Storage, Firebase, Google Analytics), Kubernetes, GitLab CI, Terraform, Snowflake, Databricks, Apache Spark, Polars, DuckDB, Apache Kafka, Debezium, Prometheus, Grafana, Python and SQL.
 - **In my own projects:** Apache Flink, Redpanda, Apache Hadoop, Power BI, ODK Central, Apache Sedona, H3, STAC, xarray and Zarr.
-- **For AI work:** Feast, LangChain, Hugging Face and Ollama.
+- **For AI work:** Feast, LangChain, Hugging Face and Ollama, and a [text-to-SQL tool](https://matidata.ethioneural.com/architecture#text-to-sql) for business teams, in production, on Gemini Flash and Llama served by Groq.
+- **For BI work:** [Kimball star schemas](https://matidata.ethioneural.com/architecture#star-schemas) with SCD Type 2 history, [KPI definitions](https://matidata.ethioneural.com/architecture#kpi-definitions) agreed with business leaders, and churn, customer lifetime value and growth analytics, in production.
 
 ## Writing and research
 
